@@ -74,3 +74,4 @@ It runs on the GPU without a physical backdrop, though accuracy depends on light
 Xsplit and Vcam are trademarks of SplitmediaLabs Limited. Xsplit Vcam Premium is distributed by SplitmediaLabs; this page references that vendor's product and does not claim affiliation with it. Feature names, version numbers, and settings paths reflect the releases listed above.
 
 <!-- m:d5a3c5f30d -->
+
